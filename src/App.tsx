@@ -64,15 +64,11 @@ export function App() {
 
     if (!isMobileDevice) return;
 
-    let enteredOnce = false;
-
     const enterFullscreen = () => {
-      if (enteredOnce) return;
       const doc = document as Document & {
         webkitFullscreenElement?: Element | null;
       };
       if (doc.fullscreenElement || doc.webkitFullscreenElement) {
-        enteredOnce = true;
         return;
       }
 
@@ -81,15 +77,9 @@ export function App() {
       };
       try {
         if (typeof el.requestFullscreen === 'function') {
-          enteredOnce = true;
-          Promise.resolve(el.requestFullscreen()).catch(() => {
-            enteredOnce = false;
-          });
+          Promise.resolve(el.requestFullscreen()).catch(() => {});
         } else if (typeof el.webkitRequestFullscreen === 'function') {
-          enteredOnce = true;
-          Promise.resolve(el.webkitRequestFullscreen()).catch(() => {
-            enteredOnce = false;
-          });
+          Promise.resolve(el.webkitRequestFullscreen()).catch(() => {});
         }
       } catch {
         // Ignore browsers that block fullscreen (e.g., restricted webviews)
