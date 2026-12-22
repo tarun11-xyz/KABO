@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+  <defs>
+    <linearGradient id="skyBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60c5f1" />
+      <stop offset="48%" stop-color="#c4b5fd" />
+      <stop offset="100%" stop-color="#fbcfe8" />
+    </linearGradient>
+    <linearGradient id="ribbonGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <linearGradient id="feltGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#4c1d95" />
+    </linearGradient>
+    <clipPath id="bannerClip">
+      <rect x="0" y="0" width="1200" height="360" rx="28" />
+    </clipPath>
+    <clipPath id="logoInnerClip">
+      <rect x="440" y="54" width="320" height="122" rx="30" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Cheerful sky background -->
+    <rect width="1200" height="360" fill="url(#skyBg)" />
+
+    <!-- Soft clouds -->
+    <g fill="#ffffff" opacity="0.55">
+      <circle cx="130" cy="70" r="42" />
+      <circle cx="170" cy="64" r="52" />
+      <circle cx="215" cy="76" r="36" />
+      <circle cx="1010" cy="82" r="40" />
+      <circle cx="1055" cy="70" r="50" />
+      <circle cx="1095" cy="86" r="34" />
+    </g>
+
+    <!-- Bottom 2.5D tabletop hint -->
+    <polygon points="100,290 1100,290 1200,360 0,360" fill="#db2777" stroke="#241e2f" stroke-width="5" />
+    <polygon points="122,302 1078,302 1168,360 32,360" fill="url(#feltGrad)" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="10 8" stroke-opacity="0.45" />
+
+    <!-- Sparkles -->
+    <text x="295" y="92" font-family="Arial, sans-serif" font-size="30" fill="#fde047" stroke="#241e2f" stroke-width="2">★</text>
+    <text x="885" y="98" font-family="Arial, sans-serif" font-size="26" fill="#fde047" stroke="#241e2f" stroke-width="2">✦</text>
+    <text x="240" y="218" font-family="Arial, sans-serif" font-size="22" fill="#ffffff" opacity="0.9">✦</text>
+    <text x="945" y="210" font-family="Arial, sans-serif" font-size="24" fill="#fde047" stroke="#241e2f" stroke-width="1.5">★</text>
+
+    <!-- Left fanned mini card backs -->
+    <g transform="translate(175, 195) rotate(-18)">
+      <rect x="-46" y="-66" width="92" height="132" rx="14" fill="#ffffff" stroke="#241e2f" stroke-width="4" />
+      <rect x="-39" y="-59" width="78" height="118" rx="10" fill="#b80000" />
+      <ellipse cx="0" cy="0" rx="28" ry="54" fill="none" stroke="#ffffff" stroke-width="6" transform="rotate(32)" />
+      <text x="0" y="6" text-anchor="middle" font-family="'Arial Black', sans-serif" font-weight="900" font-size="21" fill="#ffffff" stroke="#000000" stroke-width="5" paint-order="stroke fill" transform="rotate(-44)">KABO</text>
+    </g>
+
+    <g transform="translate(245, 212) rotate(-5)">
+      <rect x="-46" y="-66" width="92" height="132" rx="14" fill="#fffaf0" stroke="#241e2f" stroke-width="4" />
+      <text x="-32" y="-36" font-family="'Arial Black', sans-serif" font-size="22" fill="#e11d48">A</text>
+      <text x="0" y="18" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" fill="#ef4444">♥</text>
+      <rect x="-22" y="34" width="44" height="18" rx="9" fill="#fef08a" stroke="#241e2f" stroke-width="2.5" />
+      <text x="0" y="47" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="10" fill="#241e2f">1 PT</text>
+    </g>
+
+    <!-- Right fanned mini cards -->
+    <g transform="translate(955, 212) rotate(5)">
+      <rect x="-46" y="-66" width="92" height="132" rx="14" fill="#fffaf0" stroke="#241e2f" stroke-width="4" />
+      <text x="-30" y="-36" font-family="'Arial Black', sans-serif" font-size="22" fill="#1e293b">J</text>
+      <text x="0" y="18" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" fill="#1e293b">♣</text>
+      <rect x="-24" y="34" width="48" height="18" rx="9" fill="#16a34a" stroke="#241e2f" stroke-width="2.5" />
+      <text x="0" y="47" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="10" fill="#ffffff">-1 PT</text>
+    </g>
+
+    <g transform="translate(1025, 195) rotate(18)">
+      <rect x="-46" y="-66" width="92" height="132" rx="14" fill="#ffffff" stroke="#241e2f" stroke-width="4" />
+      <rect x="-39" y="-59" width="78" height="118" rx="10" fill="#b80000" />
+      <ellipse cx="0" cy="0" rx="28" ry="54" fill="none" stroke="#ffffff" stroke-width="6" transform="rotate(32)" />
+      <text x="0" y="6" text-anchor="middle" font-family="'Arial Black', sans-serif" font-weight="900" font-size="21" fill="#ffffff" stroke="#000000" stroke-width="5" paint-order="stroke fill" transform="rotate(-44)">KABO</text>
+    </g>
+
+    <!-- Main Center Card-Back-Style KABO Logo -->
+    <rect x="432" y="54" width="336" height="134" rx="36" fill="#241e2f" />
+    <rect x="432" y="46" width="336" height="134" rx="34" fill="#ffffff" stroke="#241e2f" stroke-width="6" />
+    <g clip-path="url(#logoInnerClip)">
+      <rect x="440" y="54" width="320" height="122" rx="30" fill="#c40000" />
+      <circle cx="480" cy="76" r="42" fill="#e03a3a" opacity="0.62" />
+      <ellipse cx="602" cy="116" rx="102" ry="54" fill="#e03a3a" opacity="0.58" transform="rotate(-7 602 116)" />
+      <circle cx="722" cy="146" r="44" fill="#e03a3a" opacity="0.62" />
+      <ellipse cx="600" cy="115" rx="142" ry="48" fill="none" stroke="#ffffff" stroke-width="11" transform="rotate(-8 600 115)" />
+      <g transform="translate(600, 124) rotate(-6)">
+        <text x="-6" y="18" text-anchor="middle" font-family="'Arial Black', 'Trebuchet MS', sans-serif" font-weight="900" font-size="76" letter-spacing="4" fill="#000000" stroke="#000000" stroke-width="16" stroke-linejoin="round" paint-order="stroke fill">KABO</text>
+        <text x="0" y="8" text-anchor="middle" font-family="'Arial Black', 'Trebuchet MS', sans-serif" font-weight="900" font-size="76" letter-spacing="4" fill="#ffffff" stroke="#000000" stroke-width="12" stroke-linejoin="round" paint-order="stroke fill">KABO</text>
+      </g>
+    </g>
+
+    <!-- Golden Ribbon -->
+    <rect x="506" y="170" width="188" height="36" rx="18" fill="url(#ribbonGold)" stroke="#241e2f" stroke-width="4" />
+    <text x="600" y="194" text-anchor="middle" font-family="'Trebuchet MS', Arial, sans-serif" font-weight="900" font-size="18" letter-spacing="2" fill="#241e2f">LET'S SHOW!</text>
+
+    <!-- Feature subtitle -->
+    <text x="600" y="246" text-anchor="middle" font-family="'Trebuchet MS', Arial, sans-serif" font-weight="800" font-size="22" fill="#241e2f">
+      Fast-Paced 2.5D Multiplayer Memory &amp; Bluffing Card Game
+    </text>
+    <g font-family="'Trebuchet MS', Arial, sans-serif" font-weight="800" font-size="14" fill="#241e2f">
+      <rect x="330" y="264" width="118" height="30" rx="15" fill="#fffbf2" stroke="#241e2f" stroke-width="3" />
+      <text x="389" y="284" text-anchor="middle">2–5 Players</text>
+      <rect x="462" y="264" width="132" height="30" rx="15" fill="#fffbf2" stroke="#241e2f" stroke-width="3" />
+      <text x="528" y="284" text-anchor="middle">Private Rooms</text>
+      <rect x="608" y="264" width="126" height="30" rx="15" fill="#fffbf2" stroke="#241e2f" stroke-width="3" />
+      <text x="671" y="284" text-anchor="middle">4 Live Themes</text>
+      <rect x="748" y="264" width="122" height="30" rx="15" fill="#fffbf2" stroke="#241e2f" stroke-width="3" />
+      <text x="809" y="284" text-anchor="middle">Mobile Ready</text>
+    </g>
+  </g>
+</svg>
