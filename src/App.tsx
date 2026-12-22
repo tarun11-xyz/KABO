@@ -56,6 +56,56 @@ export function App() {
   }, []);
 
   useEffect(() => {
+    const isMobileDevice =
+      typeof window !== 'undefined' &&
+      (window.matchMedia('(pointer: coarse)').matches ||
+        window.innerWidth <= 900 ||
+        /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent));
+
+    if (!isMobileDevice) return;
+
+    let enteredOnce = false;
+
+    const enterFullscreen = () => {
+      if (enteredOnce) return;
+      const doc = document as Document & {
+        webkitFullscreenElement?: Element | null;
+      };
+      if (doc.fullscreenElement || doc.webkitFullscreenElement) {
+        enteredOnce = true;
+        return;
+      }
+
+      const el = document.documentElement as HTMLElement & {
+        webkitRequestFullscreen?: () => Promise<void> | void;
+      };
+      try {
+        if (typeof el.requestFullscreen === 'function') {
+          enteredOnce = true;
+          Promise.resolve(el.requestFullscreen()).catch(() => {
+            enteredOnce = false;
+          });
+        } else if (typeof el.webkitRequestFullscreen === 'function') {
+          enteredOnce = true;
+          Promise.resolve(el.webkitRequestFullscreen()).catch(() => {
+            enteredOnce = false;
+          });
+        }
+      } catch {
+        // Ignore browsers that block fullscreen (e.g., restricted webviews)
+      }
+    };
+
+    document.addEventListener('click', enterFullscreen, { passive: true });
+    document.addEventListener('touchend', enterFullscreen, { passive: true });
+
+    return () => {
+      document.removeEventListener('click', enterFullscreen);
+      document.removeEventListener('touchend', enterFullscreen);
+    };
+  }, []);
+
+  useEffect(() => {
     let alive = true;
     let reconnectTimer: number | null = null;
 
